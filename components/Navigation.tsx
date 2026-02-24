@@ -92,6 +92,7 @@ export function Navigation() {
             onClick={handleLogoClick}
             className={`inline-flex items-center gap-2 transition-colors duration-300 ${isMenuOpen ? 'text-white' : 'text-ink'}`}
           >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/logo.png"
               alt="Gourmet AI"
