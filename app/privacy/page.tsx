@@ -58,7 +58,7 @@ export default function PrivacyPolicy() {
           <Section title="how we use your information">
             <p>we use the collected information to:</p>
             <ul>
-              <li>provide and maintain Gourmet AI's services</li>
+              <li>provide and maintain Gourmet AI&apos;s services</li>
               <li>generate recipes and cooking recommendations using ai</li>
               <li>personalize your experience and meal suggestions</li>
               <li>improve recipe accuracy and ingredient recognition</li>

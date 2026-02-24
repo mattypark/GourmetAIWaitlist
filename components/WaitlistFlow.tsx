@@ -299,7 +299,7 @@ export function WaitlistFlow({ isOpen, onClose }: WaitlistFlowProps) {
                 >
                   <div style={{ fontSize: '48px', marginBottom: '16px' }}>🎉</div>
                   <h2 style={{ fontSize: '32px', fontWeight: 500, color: '#ffffff', marginBottom: '12px' }}>
-                    you're in!
+                    you&apos;re in!
                   </h2>
                   <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: '16px' }}>
                     check your email for a note from matthew.
@@ -339,6 +339,7 @@ export function WaitlistFlow({ isOpen, onClose }: WaitlistFlowProps) {
                   {/* Input */}
                   {currentStep.type === 'textarea' ? (
                     <textarea
+                      // eslint-disable-next-line jsx-a11y/no-autofocus
                       autoFocus
                       value={currentValue}
                       onChange={(e) => {
@@ -353,6 +354,7 @@ export function WaitlistFlow({ isOpen, onClose }: WaitlistFlowProps) {
                     />
                   ) : (
                     <input
+                      // eslint-disable-next-line jsx-a11y/no-autofocus
                       autoFocus
                       type={currentStep.type}
                       value={currentValue}
