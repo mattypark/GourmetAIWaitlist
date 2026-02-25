@@ -58,7 +58,7 @@ export async function POST(request: Request) {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            from: 'Gourmet AI <onboarding@resend.dev>',
+            from: 'Gourmet AI <matthew@gourmetai.run>',
             to: normalizedEmail,
             subject: "welcome to the Gourmet AI waitlist!",
             html: `
@@ -67,7 +67,7 @@ export async function POST(request: Request) {
                 <!-- Founder photo -->
                 <div style="text-align: center; margin-bottom: 32px;">
                   <img
-                    src="https://gourmetai.app/matthew.jpg"
+                    src="https://gourmetai.run/matthew.jpg"
                     alt="Matthew Park"
                     width="80"
                     height="80"
