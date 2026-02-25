@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef, useLayoutEffect } from 'react'
 import { motion } from 'framer-motion'
-import { PhoneMockup } from '@/components/PhoneMockup'
+
 import { WaitlistFlow } from '@/components/WaitlistFlow'
 import {
   useIntroComplete,
@@ -267,7 +267,8 @@ export function Hero() {
             style={{ animationDelay: '0.5s' }}
           >
             <div className="transform -rotate-6 origin-bottom">
-              <PhoneMockup variant="script" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/screen1.png" alt="App screen" className="w-full rounded-[2rem] shadow-[0_8px_40px_rgba(0,0,0,0.12)]" />
             </div>
           </div>
 
@@ -275,7 +276,8 @@ export function Hero() {
             className="absolute left-[37%] -translate-x-1/2 bottom-0 w-[200px] tablet:w-[260px] desktop:w-[300px] z-10 animate-float"
             style={{ animationDelay: '0s' }}
           >
-            <PhoneMockup variant="library" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/screen2.png" alt="App screen" className="w-full rounded-[2rem] shadow-[0_8px_40px_rgba(0,0,0,0.12)]" />
           </div>
 
           <div
@@ -283,7 +285,8 @@ export function Hero() {
             style={{ animationDelay: '1s' }}
           >
             <div className="transform rotate-6 origin-bottom">
-              <PhoneMockup variant="calendar" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/screen3.png" alt="App screen" className="w-full rounded-[2rem] shadow-[0_8px_40px_rgba(0,0,0,0.12)]" />
             </div>
           </div>
         </div>
