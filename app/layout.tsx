@@ -4,6 +4,7 @@ import './globals.css'
 import { MotionProvider } from '@/components/providers/MotionProvider'
 import { SmoothScroll } from '@/components/providers/SmoothScroll'
 import { PageTransition } from '@/components/PageTransition'
+import { Analytics } from '@vercel/analytics/react'
 
 const dmSans = DM_Sans({
   subsets: ['latin'],
@@ -47,6 +48,7 @@ export default function RootLayout({
             </SmoothScroll>
           </PageTransition>
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   )
