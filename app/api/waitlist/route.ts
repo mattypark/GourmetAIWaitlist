@@ -76,31 +76,31 @@ export async function POST(request: Request) {
                 </div>
 
                 <!-- Greeting -->
-                <h1 style="font-size: 22px; font-weight: 600; color: #1A1A1A; margin: 0 0 8px 0; text-align: center;">
-                  Welcome to the Gourmet AI Waitlist!
-                </h1>
-
                 <p style="font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 20px 0;">
-                  Hi${name ? ` ${name}` : ''}, my name is Matthew Park, and thanks for joining the waitlist.
+                  Hi${name ? ` ${name}` : ''},
                 </p>
 
                 <p style="font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 20px 0;">
-                  I'm building something that genuinely helps people with cooking — especially when it comes to eating organic, lean bulking, or cutting. The idea is simple: snap a photo of your fridge or the meals you already have in mind, and Gourmet AI automatically generates the ingredients list and clear, step-by-step directions for how to cook it.
+                  my name is Matthew Park, and thanks for joining the waitlist!
                 </p>
 
                 <p style="font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 20px 0;">
-                  I know this is something I've been wanting ever since I was younger — so it's absolutely amazing that I'm getting to build this for people out in the world. I'm genuinely excited about the work going into this, and I'm super excited to launch the first version very, very soon.
+                  I'm building something that genuinely helps people with cooking ORGANICALLY, especially when it comes to lean bulking, or cutting. The idea is simple: snap a photo of your fridge or the meals you already have in mind, and Gourmet AI automatically generates the ingredients list and clear, step-by-step directions for how to cook it!
+                </p>
+
+                <p style="font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 20px 0;">
+                  I know this is something I've been wanting ever since I was younger — so it's absolutely amazing that I'm getting to build this for people out in the world. I'm genuinely excited about the work going into this, and I'm super excited to launch the first version very, very soon...
                 </p>
 
                 <p style="font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 32px 0;">
-                  I'll reach out personally when early access is ready. Stay tuned.
+                  I'll reach out personally when early access is ready! Stay tuned, cause this is gonna affect people's lives for SURE.
                 </p>
 
                 <!-- Divider -->
                 <div style="border-top: 1px solid #EEEEEE; margin-bottom: 24px;"></div>
 
                 <p style="font-size: 14px; color: #999999; margin: 0;">
-                  — Matthew Park, founder of Gourmet AI
+                  — founder of Gourmet AI,<br/>Matthew Park
                 </p>
               </div>
             `,
