@@ -2,26 +2,25 @@
 
 import { motion } from 'framer-motion'
 import { AnimatedSection } from '@/components/AnimatedSection'
-import { PhoneMockup } from '@/components/PhoneMockup'
 
 const steps = [
   {
     number: '01',
     title: 'Snap your ingredients',
     description: 'Open Gourmet AI and take a photo of your fridge, pantry, or countertop. Our AI identifies every ingredient in seconds.',
-    variant: 'library' as const,
+    image: '/screen1.png',
   },
   {
     number: '02',
     title: 'Get real recipes',
     description: 'Gourmet AI searches top cooking websites and generates detailed, step-by-step recipes tailored to your exact ingredients.',
-    variant: 'script' as const,
+    image: '/screen2.png',
   },
   {
     number: '03',
     title: 'Cook & enjoy',
     description: 'Pick a recipe, follow the steps, and enjoy a meal made from what you already have. No grocery run needed.',
-    variant: 'calendar' as const,
+    image: '/screen3.png',
   },
 ]
 
@@ -71,7 +70,8 @@ export function HowItWorks() {
                 transition={{ delay: 0.15, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
               >
                 <div className="w-[220px] tablet:w-[260px]">
-                  <PhoneMockup variant={step.variant} />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={step.image} alt={step.title} className="w-full rounded-[2rem] shadow-[0_8px_40px_rgba(0,0,0,0.12)]" />
                 </div>
               </motion.div>
             </div>
