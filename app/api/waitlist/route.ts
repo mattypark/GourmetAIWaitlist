@@ -163,14 +163,14 @@ export async function POST(request: Request) {
             html: `
               <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 520px; margin: 0 auto; padding: 48px 24px; background: #ffffff;">
 
-                <!-- Founder photo -->
+                <!-- Logo -->
                 <div style="text-align: center; margin-bottom: 32px;">
                   <img
-                    src="https://gourmetai.run/matthew.jpg"
-                    alt="Matthew Park"
+                    src="https://gourmetai.run/logo-email.png"
+                    alt="Gourmet AI"
                     width="80"
                     height="80"
-                    style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid #F0F4E8;"
+                    style="width: 80px; height: 80px; border-radius: 16px; object-fit: cover;"
                   />
                 </div>
 
