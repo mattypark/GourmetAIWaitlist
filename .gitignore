@@ -19,6 +19,13 @@
 # misc
 .DS_Store
 *.pem
+*.heic
+*.HEIC
+
+# screenshots and local assets (not part of the app)
+Screenshot*.png
+Simulator Screenshot*.png
+AdobeStock_*
 
 # debug
 npm-debug.log*
